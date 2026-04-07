@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="420" viewBox="0 0 300 420" role="img" aria-label="Book cover placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#eef2f7"/>
+      <stop offset="1" stop-color="#dbe3ec"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="420" rx="16" fill="url(#g)"/>
+  <rect x="36" y="36" width="228" height="348" rx="12" fill="#ffffff" stroke="#c6d0db"/>
+  <rect x="56" y="76" width="188" height="8" rx="4" fill="#a9b7c8"/>
+  <rect x="56" y="98" width="150" height="8" rx="4" fill="#bcc8d6"/>
+  <rect x="56" y="180" width="188" height="120" rx="8" fill="#f1f5f9" stroke="#d6dee8"/>
+  <path d="M150 208l26 36h-52z" fill="#c2cfdd"/>
+  <circle cx="132" cy="202" r="10" fill="#d3dde9"/>
+  <text x="150" y="332" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#7a8898">No Cover</text>
+</svg>
